@@ -1,0 +1,54 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap');
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Inter", sans-serif;
+
+  --color-maritime-950: #0F172A;
+  --color-maritime-900: #1e293b;
+  --color-maritime-accent: #3B82F6;
+  --color-maritime-blue-light: #60A5FA;
+}
+
+@layer base {
+  body {
+    @apply bg-maritime-950 text-[#F8FAFC] font-sans antialiased overflow-hidden;
+  }
+}
+
+@layer utilities {
+  .grid-pattern {
+    background-image: radial-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+
+  .accent-line {
+    height: 2px;
+    background: linear-gradient(90deg, #3B82F6, #60A5FA);
+    width: 120px;
+  }
+
+  .geometric-shape {
+    @apply absolute border border-white/10;
+  }
+
+  .circle-lg {
+    width: 400px;
+    height: 400px;
+    border-radius: 50%;
+  }
+
+  .circle-sm {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border-color: rgba(59, 130, 246, 0.3);
+  }
+
+  .compass-line {
+    @apply absolute bg-white/5 w-px h-[200%];
+    left: 50%;
+    top: -50%;
+  }
+}
